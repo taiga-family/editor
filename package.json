@@ -66,6 +66,11 @@
     "jest": {
         "preset": "@taiga-ui/jest-config"
     },
+    "overrides": {
+        "nx": {
+            "smol-toml": "1.7.1"
+        }
+    },
     "devDependencies": {
         "@angular-devkit/build-angular": "19.2.27",
         "@angular-devkit/core": "19.2.27",
@@ -127,10 +132,5 @@
             "@taiga-ui/editor",
             "^editor$"
         ]
-    },
-    "overrides": {
-        "nx": {
-            "smol-toml": "1.7.1"
-        }
     }
 }
