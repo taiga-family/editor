@@ -1,5 +1,3 @@
-declare const globalThis: {document: Document | undefined};
-
 function migration(element: Element): void {
     Array.from(element.children).forEach((child) => {
         if (child.children.length) {
@@ -43,7 +41,7 @@ function migration(element: Element): void {
 }
 
 function migrateHeading(selector: string, element: Element): void {
-    if (globalThis.document) {
+    if (typeof document !== 'undefined') {
         const heading = document.createElement(selector);
 
         heading.innerHTML = element.innerHTML;
@@ -66,7 +64,7 @@ function migrateHeading(selector: string, element: Element): void {
 }
 
 function migrateParagraph(fontSize: string, element: Element): void {
-    if (globalThis.document) {
+    if (typeof document !== 'undefined') {
         const p = document.createElement('p');
         const span = document.createElement('span');
 
@@ -82,7 +80,7 @@ function migrateParagraph(fontSize: string, element: Element): void {
 }
 
 function migrateFontHighlight(element: Element): void {
-    if (globalThis.document) {
+    if (typeof document !== 'undefined') {
         const span = document.createElement('span');
 
         span.setAttribute('style', `color: ${element.getAttribute('color')}`);
