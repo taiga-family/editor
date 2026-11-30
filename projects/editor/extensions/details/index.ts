@@ -24,8 +24,6 @@ export interface TuiDetailsExtensionOptions extends DetailsOptions {
     inheritOpen?: boolean;
 }
 
-declare const globalThis: {document: Document | undefined};
-
 export const TuiDetails = Details.extend<TuiDetailsExtensionOptions>({
     addOptions() {
         return {
@@ -70,8 +68,9 @@ export const TuiDetails = Details.extend<TuiDetailsExtensionOptions>({
     },
 
     addNodeView() {
-        return globalThis.document
-            ? ({node, getPos, editor}): NodeView => {
+        return typeof document === 'undefined'
+            ? null
+            : ({node, getPos, editor}): NodeView => {
                   const wrapper = document.createElement('div');
                   const details = document.createElement('details');
                   const collapseButton = document.createElement('button');
@@ -120,8 +119,7 @@ export const TuiDetails = Details.extend<TuiDetailsExtensionOptions>({
                       dom: wrapper,
                       contentDOM: details,
                   };
-              }
-            : null;
+              };
     },
     addCommands(): Partial<RawCommands> {
         return {

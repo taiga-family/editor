@@ -12,8 +12,6 @@ declare module '@tiptap/core' {
     }
 }
 
-declare const globalThis: {document: Document | undefined};
-
 export interface TuiEditorGroupOptions {
     readonly createOnEnter: boolean;
     readonly draggable: boolean;
@@ -64,8 +62,9 @@ export const tuiCreateGroupExtension = (
         },
 
         addNodeView() {
-            return globalThis.document
-                ? ({HTMLAttributes, node}): NodeView => {
+            return typeof document === 'undefined'
+                ? null
+                : ({HTMLAttributes, node}): NodeView => {
                       const dom = document.createElement('div');
                       const content = document.createElement('div');
 
@@ -91,8 +90,7 @@ export const tuiCreateGroupExtension = (
                       }
 
                       return {dom, contentDOM: content};
-                  }
-                : null;
+                  };
         },
 
         addCommands(): Partial<RawCommands> {

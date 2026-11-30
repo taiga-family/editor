@@ -22,8 +22,6 @@ import {
 
 import {TuiEditorPortalService} from './portal/editor-portal.service';
 
-declare const globalThis: {document: Document | undefined};
-
 export const TUI_EDITOR_PROVIDERS = [
     {
         provide: LAZY_EDITOR_EXTENSIONS,
@@ -82,7 +80,7 @@ export const TUI_EDITOR_PROVIDERS = [
                 take(1),
                 map(([Editor, extensions]) => {
                     try {
-                        if (!globalThis.document) {
+                        if (typeof document === 'undefined') {
                             globalThis.document = winRef.document;
                         }
 
