@@ -127,5 +127,10 @@
             "@taiga-ui/editor",
             "^editor$"
         ]
+    },
+    "overrides": {
+        "nx": {
+            "smol-toml": "1.7.1"
+        }
     }
 }
