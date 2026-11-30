@@ -4916,212 +4916,212 @@ var DEMO_PAGES = [
 var routes = [
   tuiProvideRoutePageTab({
     path: TuiDemoPath.GettingStarted,
-    loadComponent: async () => import("./chunk-HL4XCMXV.js"),
+    loadComponent: async () => import("./chunk-NINTLUCT.js"),
     title: "Getting started"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.StarterKit,
-    loadComponent: async () => import("./chunk-ZBIYO7VO.js"),
+    loadComponent: async () => import("./chunk-HJXURVHE.js"),
     title: "StarterKit"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Options,
-    loadComponent: async () => import("./chunk-QWKMCMAP.js"),
+    loadComponent: async () => import("./chunk-A7RGG7XI.js"),
     title: "ParseOptions"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Sanitize,
-    loadComponent: async () => import("./chunk-NKCBE4QT.js"),
+    loadComponent: async () => import("./chunk-IUQHZZDX.js"),
     title: "Sanitize"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Font,
-    loadComponent: async () => import("./chunk-Q4JME6C3.js"),
+    loadComponent: async () => import("./chunk-U3DMCWTU.js"),
     title: "Font"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Anchors,
-    loadComponent: async () => import("./chunk-5B27K55S.js"),
+    loadComponent: async () => import("./chunk-PYAHOUY5.js"),
     title: "Anchors"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Appearance,
-    loadComponent: async () => import("./chunk-OFVQXRR7.js"),
+    loadComponent: async () => import("./chunk-M54ZSYDH.js"),
     title: "Appearance"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Checkbox,
-    loadComponent: async () => import("./chunk-74ZXZ2VE.js"),
+    loadComponent: async () => import("./chunk-NFAB2ZNP.js"),
     title: "Checkbox"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Mention,
-    loadComponent: async () => import("./chunk-GT6CMDEY.js"),
+    loadComponent: async () => import("./chunk-KPEI4VZ4.js"),
     title: "Mention"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Details,
-    loadComponent: async () => import("./chunk-CTSXZCT4.js"),
+    loadComponent: async () => import("./chunk-CAAGQVDS.js"),
     title: "Details"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Dialog,
-    loadComponent: async () => import("./chunk-EO3PPAFL.js"),
+    loadComponent: async () => import("./chunk-3BMGLK4L.js"),
     title: "Dialog"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.CharacterCounter,
-    loadComponent: async () => import("./chunk-T2Q3KPVI.js"),
+    loadComponent: async () => import("./chunk-LHEAYIAN.js"),
     title: "Character counter"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.SlashCommand,
-    loadComponent: async () => import("./chunk-2OBMDGLY.js"),
+    loadComponent: async () => import("./chunk-M2XQ5IYV.js"),
     title: "Slash commands"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Focus,
-    loadComponent: async () => import("./chunk-JGVWRPKK.js"),
+    loadComponent: async () => import("./chunk-CUJUMRWY.js"),
     title: "Focus"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Form,
-    loadComponent: async () => import("./chunk-MNBS47PT.js"),
+    loadComponent: async () => import("./chunk-C4H4LKBZ.js"),
     title: "Form"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Groups,
-    loadComponent: async () => import("./chunk-WDDWUZ24.js"),
+    loadComponent: async () => import("./chunk-XXOGIF3U.js"),
     title: "Groups"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.TableOfContents,
-    loadComponent: async () => import("./chunk-HX3LPKJE.js"),
+    loadComponent: async () => import("./chunk-TPGWOVEX.js"),
     title: "Table of Contents"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.UploadFiles,
-    loadComponent: async () => import("./chunk-TBR4GWEU.js"),
+    loadComponent: async () => import("./chunk-LX4PTG7F.js"),
     title: "Upload files"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.PasteEmojiTool,
-    loadComponent: async () => import("./chunk-QOBJTP4L.js"),
+    loadComponent: async () => import("./chunk-QFIIMTC7.js"),
     title: "Editor \u2014 Paste emoji custom tool"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.Span,
-    loadComponent: async () => import("./chunk-53W5HAAL.js"),
+    loadComponent: async () => import("./chunk-ARNOP42W.js"),
     title: "Editor \u2014 span thread tool"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ColorPickerTool,
-    loadComponent: async () => import("./chunk-X52XSNCU.js"),
+    loadComponent: async () => import("./chunk-IUAKWSKL.js"),
     title: "Editor \u2014 Color picker custom tool"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.PasteImageTool,
-    loadComponent: async () => import("./chunk-RQ3ZOGXA.js"),
+    loadComponent: async () => import("./chunk-6B7AQKOJ.js"),
     title: "Editor \u2014 Paste image custom tool"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.PasteImageTool,
-    loadComponent: async () => import("./chunk-RQ3ZOGXA.js"),
+    loadComponent: async () => import("./chunk-6B7AQKOJ.js"),
     title: "Editor \u2014 Paste image custom tool"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.HighlightText,
-    loadComponent: async () => import("./chunk-QKFIVNCR.js"),
+    loadComponent: async () => import("./chunk-MDJD46NW.js"),
     title: "Editor \u2014 Highlight text"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ProcessingLegacyHtml,
-    loadComponent: async () => import("./chunk-J2ND4ZMS.js"),
+    loadComponent: async () => import("./chunk-XEP6EGSG.js"),
     title: "Editor \u2014 Legacy html"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ProcessingCleanupHtml,
-    loadComponent: async () => import("./chunk-7SBND3Q7.js"),
+    loadComponent: async () => import("./chunk-5XZHLUVC.js"),
     title: "Editor \u2014 Cleanup html"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ClipboardPaste,
-    loadComponent: async () => import("./chunk-QLUMDWG2.js"),
+    loadComponent: async () => import("./chunk-DNLVYKQO.js"),
     title: "Editor \u2014 Clipboard paste"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ProcessingMarkdown,
-    loadComponent: async () => import("./chunk-JLMZQSHH.js"),
+    loadComponent: async () => import("./chunk-2TIZ4HI7.js"),
     title: "Editor \u2014 Markdown"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ProcessingMarkdownExtension,
-    loadComponent: async () => import("./chunk-FMNQG4WJ.js"),
+    loadComponent: async () => import("./chunk-7XIHM5UM.js"),
     title: "Editor \u2014 Markdown"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.HighlightCode,
-    loadComponent: async () => import("./chunk-RQ23JJ5Z.js"),
+    loadComponent: async () => import("./chunk-E525Y6XJ.js"),
     title: "Editor \u2014 Highlight code"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ImagesResizable,
-    loadComponent: async () => import("./chunk-DMEEB4EC.js"),
+    loadComponent: async () => import("./chunk-ZXSYSGQW.js"),
     title: "Editor  \u2014 Resizable images"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ImagesLink,
-    loadComponent: async () => import("./chunk-NJPQLB6H.js"),
+    loadComponent: async () => import("./chunk-L5PNFN3A.js"),
     title: "Editor  \u2014 Image as link"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ImagesPreview,
-    loadComponent: async () => import("./chunk-DAN55G6V.js"),
+    loadComponent: async () => import("./chunk-DDLVHXCF.js"),
     title: "Editor  \u2014 Preview images"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.UploadImages,
-    loadComponent: async () => import("./chunk-MDZC7OWO.js"),
+    loadComponent: async () => import("./chunk-4N23VHFH.js"),
     title: "Editor \u2014 Upload images"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.EmbedYoutube,
-    loadComponent: async () => import("./chunk-WLVTQG2Y.js"),
+    loadComponent: async () => import("./chunk-5K3RGZLL.js"),
     title: "Editor \u2014 YouTube"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.EmbedIframe,
-    loadComponent: async () => import("./chunk-ZTUIBDOL.js"),
+    loadComponent: async () => import("./chunk-QBP6PWG4.js"),
     title: "Editor \u2014 Iframe"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.EmbedHtml5,
-    loadComponent: async () => import("./chunk-CMU4OQ7W.js"),
+    loadComponent: async () => import("./chunk-IK6USF47.js"),
     title: "Editor \u2014 HTML5"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.EmbedPDF,
-    loadComponent: async () => import("./chunk-NKQVFMLO.js"),
+    loadComponent: async () => import("./chunk-HIEG36IJ.js"),
     title: "Editor \u2014 PDF"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ToolbarBottom,
-    loadComponent: async () => import("./chunk-UGHIW6ML.js"),
+    loadComponent: async () => import("./chunk-5A2F7VOY.js"),
     title: "Editor \u2014 Toolbar"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ToolbarFloating,
-    loadComponent: async () => import("./chunk-ADR5626I.js"),
+    loadComponent: async () => import("./chunk-36U7BQFP.js"),
     title: "Editor \u2014 Toolbar"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ToolbarShared,
-    loadComponent: async () => import("./chunk-6PYEEI2O.js"),
+    loadComponent: async () => import("./chunk-GT74Z5FR.js"),
     title: "Editor \u2014 Toolbar"
   }),
   tuiProvideRoutePageTab({
     path: TuiDemoPath.ToolbarCustom,
-    loadComponent: async () => import("./chunk-W5W7SVNO.js"),
+    loadComponent: async () => import("./chunk-R33NBT5O.js"),
     title: "Editor \u2014 Toolbar"
   }),
   {
