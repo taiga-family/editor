@@ -1,0 +1,1 @@
+import{a,b}from"./chunk-FYM7LPJ3.js";import"./chunk-TIN56R7K.js";import"./chunk-APV3TJBM.js";import"./chunk-6FFNGJHY.js";import"./chunk-HVCLDDF2.js";import"./chunk-DAQOROHW.js";export{a as TUI_EDITOR_GROUP_DEFAULT_OPTIONS,b as tuiCreateGroupExtension};
