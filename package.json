@@ -89,7 +89,7 @@
         "@nx/angular": "22.7.5",
         "@nx/cypress": "22.7.5",
         "@nx/jest": "22.7.5",
-        "@playwright/test": "1.62.1",
+        "@playwright/test": "1.65.2",
         "@taiga-ui/addon-doc": "5.18.0",
         "@taiga-ui/addon-mobile": "5.18.0",
         "@taiga-ui/cdk": "5.18.0",
